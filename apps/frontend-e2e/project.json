@@ -1,0 +1,8 @@
+{
+  "name": "frontend-e2e",
+  "projectType": "application",
+  "root": "apps/frontend-e2e",
+  "sourceRoot": "apps/frontend-e2e/src",
+  "targets": {},
+  "tags": []
+}
