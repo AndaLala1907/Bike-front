@@ -1,0 +1,76 @@
+@import '../../styles/variables.scss';
+
+.hero {
+  width: 100vw;
+  height: 56vw;
+  position: relative;
+  margin-top: 90px;
+  background-image: url('/assets/images/hero-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-left: clamp(16px, 11.8vw, 179px);
+  padding-right: $padding-horizontal;
+  padding-top: clamp(100px, 11.7vw, 178px);
+
+  @media (max-width: 768px) {
+    margin-top: 64px;
+    height: auto;
+    padding: $section-spacing-mobile $padding-horizontal;
+  }
+}
+
+.content {
+  color: $color-white;
+  max-width: clamp(280px, 49.8vw, 753px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  h1 {
+    font-family: 'Ag M3 Display Large', sans-serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: $font-hero-title;
+    line-height: 1.1;
+    margin-bottom: clamp(30px, 4.6vw, 70px);
+
+    @media (max-width: 768px) {
+      font-size: clamp(28px, 7vw, 48px);
+    }
+  }
+
+  p {
+    font-family: 'Ag M3 Display Small', sans-serif;
+    font-style: italic;
+    font-size: $font-hero-subtitle;
+    margin-bottom: clamp(30px, 4.6vw, 70px);
+
+    @media (max-width: 768px) {
+      font-size: clamp(16px, 4.5vw, 22px);
+    }
+  }
+}
+
+.heroButton {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: $font-button;
+  padding: $button-padding-y $button-padding-x;
+  background: $color-white;
+  color: $color-black;
+  transition: all 0.3s ease;
+  box-shadow: $shadow-soft;
+  border: none;
+  cursor: pointer;
+  width: fit-content;
+
+  &:hover {
+    background: $color-green;
+    color: $color-white;
+  }
+}

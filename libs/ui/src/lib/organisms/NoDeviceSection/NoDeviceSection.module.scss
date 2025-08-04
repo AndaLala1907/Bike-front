@@ -1,0 +1,144 @@
+@import '../../styles/variables.scss';
+
+.wrapper {
+  padding: $section-spacing $padding-horizontal;
+  background-color: $color-white;
+  padding-left: 0;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.left {
+  background-color: $color-green;
+  padding: 4vw;
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+
+  .titleRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2vw;
+    margin-bottom: 0.4vw;
+
+    h2 {
+      font-family: 'Ag Header H1', sans-serif;
+      font-size: $font-h2;
+      font-style: italic;
+      color: $color-black;
+      margin: 0;
+      flex: 1;
+      text-align: left;
+    }
+
+    .circle {
+      width: clamp(300px, 24vw, 600px);
+      height: clamp(300px, 24vw, 600px);
+      background-color: $color-green;
+      border-radius: 50%;
+      box-shadow: $shadow-soft;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2vw;
+      flex-shrink: 0;
+      transform: translate(-10vw, 5vw);
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: lighten($color-green, 5%);
+      }
+
+      .icon {
+        width: clamp(40px, 4vw, 64px);
+        height: clamp(40px, 4vw, 64px);
+        stroke: $color-black;
+        fill: none;
+        transform: scale(1) rotate(-5deg);
+        transition: stroke 0.2s ease, transform 0.3s ease;
+
+        &:hover {
+          stroke: darken($color-black, 20%);
+          transform: scale(1.15) rotate(3deg);
+        }
+      }
+
+      span {
+        font-size: clamp(24px, 3vw, 36px);
+        font-weight: bold;
+        color: $color-black;
+        transition: transform 0.2s ease, color 0.2s ease;
+        transform: scale(1.1);
+
+        &:hover {
+          color: darken($color-black, 20%);
+          transform: scale(1.2);
+        }
+      }
+    }
+  }
+
+  p {
+    font-family: 'Ag M3 Display Small', sans-serif;
+    font-size: $font-body-md;
+    color: $color-black;
+    font-style: italic;
+    margin-top: 0.6vw;
+    margin-bottom: 1.5vw;
+    line-height: 1.6;
+    max-width: 60ch;
+    text-align: left;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 1.5vw;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 1vw;
+    flex-wrap: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .left {
+    .titleRow {
+      flex-direction: column;
+      align-items: flex-start;
+
+      h2 {
+        text-align: left;
+        width: 100%;
+        margin-bottom: 1vw;
+      }
+
+      .circle {
+        order: 1;
+        margin: 3vw auto 2vw auto;
+        width: clamp(180px, 45vw, 240px);
+        height: clamp(180px, 45vw, 240px);
+        transform: none !important;
+      }
+    }
+
+    p {
+      text-align: left;
+      margin-top: 1vw;
+      margin-bottom: 2vw;
+    }
+
+    .buttons {
+      flex-direction: row;
+      justify-content: center;
+      gap: 4vw;
+    }
+  }
+}

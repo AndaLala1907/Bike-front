@@ -1,0 +1,76 @@
+@import '../../styles/variables.scss';
+
+.carouselSection {
+  padding: $section-spacing $padding-horizontal;
+  background-color: $color-gray;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2vw;
+}
+
+.title {
+  font-family: 'Ag M3 Display Large', sans-serif;
+  font-style: italic;
+  font-size: $font-h2;
+  color: $color-black;
+}
+
+.arrows {
+  display: flex;
+  gap: 1vw;
+
+  button {
+    background: none;
+    border: none;
+    padding: 0.5vw;
+    cursor: pointer;
+
+    img {
+      width: 2vw;
+      height: 2vw;
+    }
+  }
+}
+
+.cardsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 2vw;
+  overflow: hidden;
+  padding-bottom: 1vw;
+
+  & > * {
+    flex: 0 0 calc(100% / 3 - 1.34vw);
+  }
+
+  @media (max-width: 767px) {
+    & > * {
+      flex: 0 0 100%;
+    }
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 2vw;
+  gap: 1vw;
+}
+
+.dot {
+  width: 0.8vw;
+  height: 0.8vw;
+  background-color: $color-white;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+
+  &.active {
+    background-color: $color-black;
+  }
+}

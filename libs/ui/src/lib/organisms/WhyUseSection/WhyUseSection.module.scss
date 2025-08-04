@@ -1,0 +1,143 @@
+@import '../../styles/variables.scss';
+
+.whyBikeApi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $section-spacing $padding-horizontal;
+  gap: 4vw;
+
+  .textContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    h1 {
+      font-family: 'AgHeaderH1', sans-serif;
+      font-style: italic;
+      font-size: $font-h1;
+      color: $color-black;
+      margin-bottom: 2.5vw;
+
+      span {
+        background: $gradient-primary;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2vw;
+
+      li {
+        display: flex;
+        align-items: center;
+
+        .iconWrapper {
+          width: $icon-wrapper-size;
+          height: $icon-wrapper-size;
+          min-width: $icon-wrapper-size;
+          min-height: $icon-wrapper-size;
+          background: $gradient-primary;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 1.5vw;
+          box-shadow: $icon-shadow;
+        }
+
+        .icon {
+          width: $icon-size;
+          height: $icon-size;
+          color: $color-white;
+        }
+
+        .benefitText {
+          font-size: $font-body-lg;
+          font-family: 'AgHeadlineLarge', sans-serif;
+          font-weight: bold;
+          color: $color-black;
+        }
+      }
+    }
+  }
+
+  .imageContent {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      width: 100%;
+      height: auto;
+      max-height: 90vh;
+      object-fit: contain;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .whyBikeApi {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4vw;
+    padding: $section-spacing $padding-horizontal;
+
+    .textContent {
+      order: 1;
+      align-items: flex-start;
+
+      h1 {
+        font-size: $font-h1;
+        margin-bottom: 4vw;
+      }
+
+      ul {
+        order: 3;
+        gap: 4vw;
+
+        li {
+          .iconWrapper {
+            width: $icon-wrapper-size;
+            height: $icon-wrapper-size;
+            min-width: $icon-wrapper-size;
+            min-height: $icon-wrapper-size;
+            margin-right: 3vw;
+          }
+
+          .icon {
+            width: $icon-size;
+            height: $icon-size;
+          }
+
+          .benefitText {
+            font-size: $font-body-lg;
+          }
+        }
+      }
+    }
+
+    .imageContent {
+      order: 2;
+      width: 100%;
+      justify-content: center;
+      padding: 4vw 0;
+
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        max-height: 45vh;
+      }
+    }
+  }
+}

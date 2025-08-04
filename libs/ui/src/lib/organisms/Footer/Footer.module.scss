@@ -1,0 +1,54 @@
+@import '../../styles/variables.scss';
+
+.footer {
+  background: url('/assets/images/footer-wave.png') no-repeat center top;
+  background-size: cover;
+  padding: 0 $padding-horizontal;
+  text-align: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2vw;
+  padding-top: 5vw;
+  padding-bottom: 3vw;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5vw;
+
+  a {
+    font-family: $font-body;
+    font-size: clamp(12px, 1.2vw, 16px);
+    color: $color-white;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.copyright {
+  font-size: clamp(12px, 1.1vw, 14px);
+  font-family: $font-body;
+  color: $color-white;
+  margin-top: 1.5vw;
+}
+
+@media screen and (max-width: 600px) {
+  .links {
+    flex-direction: column;
+    gap: 3vw;
+  }
+
+  .copyright {
+    margin-top: 4vw;
+  }
+}

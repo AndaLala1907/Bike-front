@@ -1,0 +1,46 @@
+@import '../../styles/variables.scss';
+
+.trustedSection {
+  width: 100%;
+  padding: $section-spacing $padding-horizontal;
+  box-sizing: border-box;
+  overflow: hidden;
+  background-color: $color-white;
+}
+
+.title {
+  font-size: $font-h2;
+  font-style: italic;
+  font-weight: bold;
+  color: $color-black;
+  margin-bottom: 50px;
+  text-align: left;
+}
+
+.carouselWrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carouselTrack {
+  display: flex;
+  gap: 100px;
+  animation: scrollLeft 30s linear infinite;
+  width: max-content;
+}
+
+.logo {
+  width: clamp(120px, 13vw, 200px);
+  height: clamp(45px, 5vw, 75px);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
