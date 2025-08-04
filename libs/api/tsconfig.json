@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "module": "esnext",
+    "target": "es2020",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*"]
+}

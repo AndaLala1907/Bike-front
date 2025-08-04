@@ -1,0 +1,17 @@
+{
+  "name": "api",
+  "projectType": "library",
+  "root": "libs/api",
+  "sourceRoot": "libs/api/src",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "outputPath": "dist/libs/api",
+        "main": "libs/api/src/index.ts",
+        "tsConfig": "libs/api/tsconfig.lib.json"
+      }
+    }
+  },
+  "tags": []
+}
