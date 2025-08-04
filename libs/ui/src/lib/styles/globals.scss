@@ -1,0 +1,37 @@
+@font-face {
+  font-family: 'Hand Regular';
+  src: url('/fonts/PatrickHand-Regular.woff2') format('woff2'),
+    url('/fonts/PatrickHand-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BodyTextBt3';
+  src: url('/fonts/Inter28pt-Regular.woff2') format('woff2'),
+    url('/fonts/Inter28pt-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import './variables.scss';
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'BodyTextBt3', sans-serif;
+  background-color: $color-light-gray;
+  color: $color-primary-dark;
+}
+#__next {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
