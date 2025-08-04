@@ -1,0 +1,110 @@
+@import '../../styles/variables.scss';
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.layerOne {
+  width: clamp(280px, 65vw, 1000px);
+  padding: 3vw;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 2vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.layerTwo {
+  width: clamp(260px, 65vw, 940px);
+  padding: clamp(24px, 3vw, 60px) clamp(20px, 2.5vw, 40px);
+  background-color: rgba(0, 0, 0, 0.85);
+  border-radius: 1.5vw;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2vw, 36px);
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.2);
+  overflow: visible;
+  position: relative;
+}
+
+.title {
+  font-size: clamp(26px, 3vw, 40px);
+  font-family: 'Ag M3 Display Large', sans-serif;
+  font-style: italic;
+  color: $color-white;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(14px, 2vw, 28px);
+  position: relative;
+  overflow: visible;
+
+  input {
+    width: 100%;
+    padding: clamp(12px, 1.2vw, 18px);
+    font-size: clamp(14px, 1.2vw, 18px);
+    border-radius: 0.8vw;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: $color-white;
+
+    &::placeholder {
+      color: $color-gray-dark;
+    }
+  }
+}
+.selectCustom {
+  width: 100%;
+  max-width: 100%;
+  padding: clamp(12px, 1.2vw, 18px);
+  font-size: clamp(14px, 1.2vw, 18px);
+  border-radius: 0.8vw;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: $color-white;
+  appearance: none;
+  font-family: inherit;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 clamp(2px, 0.4vw, 4px) rgba(255, 255, 255, 0.3);
+  }
+
+  option {
+    background-color: #1a1a1a;
+    color: $color-white;
+    padding: clamp(8px, 1vw, 16px);
+    font-size: clamp(14px, 1.2vw, 18px);
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.footer {
+  text-align: center;
+  font-size: $font-body-md;
+  color: $color-white;
+  margin-top: 0;
+
+  a {
+    margin-left: 0.5vw;
+    color: $color-green;
+
+    &:hover {
+      color: lighten($color-green, 10%);
+      text-decoration: underline;
+    }
+  }
+}
