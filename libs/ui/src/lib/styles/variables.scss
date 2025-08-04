@@ -1,0 +1,58 @@
+$color-black: #1a1a1a;
+$color-white: #f9f9f9;
+$color-green: #aab99c;
+$color-gray: #c1c3ca;
+$color-light-gray: #f5f5f4;
+$color-primary-dark: #123456;
+$color-gray-dark: #414141;
+
+$gradient-primary: linear-gradient(to right, #aab99c, #f5f5f4);
+$mobile-menu-overlay: rgba(0, 0, 0, 0.6);
+
+$shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+$font-h1: clamp(28px, 4.2vw, 60px);
+$font-h2: clamp(24px, 3.2vw, 48px);
+$font-h3: clamp(20px, 2.7vw, 40px);
+$font-body-lg: clamp(16px, 1.5vw, 20px);
+$font-body-md: clamp(14px, 1.1vw, 18px);
+$font-body-sm: clamp(12px, 0.9vw, 16px);
+$font-body: 'BodyTextBt3', sans-serif;
+$font-logo: 'Hand Regular', sans-serif;
+$font-hero-title: clamp(20px, 4vw, 54px);
+$font-hero-subtitle: clamp(10px, 1.5vw, 22px);
+$font-button: clamp(11px, 1vw, 16px);
+
+$border-radius-lg: 50px;
+
+$button-padding-y: clamp(10px, 1vw, 18px);
+$button-padding-x: clamp(20px, 2.5vw, 40px);
+
+$icon-wrapper-size: clamp(40px, 3.5vw, 60px);
+$icon-size: clamp(24px, 2vw, 32px);
+
+$icon-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+$padding-horizontal-web: 100px;
+$padding-horizontal-mobile: 20px;
+
+$padding-horizontal: clamp(
+  $padding-horizontal-mobile,
+  5vw,
+  $padding-horizontal-web
+);
+
+$section-spacing-mobile: 20px;
+$section-spacing-desktop: 150px;
+
+$section-spacing: clamp($section-spacing-mobile, 5vw, $section-spacing-desktop);
+
+$navbar-height-desktop: 90px;
+$navbar-height-mobile: 64px;
+
+$section-gap: clamp(20px, 2.5vw, 40px);
+$link-gap: clamp(24px, 4vw, 48px);
+$link-gap-mobile: clamp(16px, 3vw, 24px);
+
+$font-link-footer: clamp(12px, 1.2vw, 16px);
+$font-copy-footer: clamp(10px, 1vw, 14px);
