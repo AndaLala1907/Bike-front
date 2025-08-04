@@ -1,0 +1,42 @@
+@import '../../styles/variables.scss';
+
+.typography {
+  color: $color-black;
+  font-family: inherit;
+  margin: 0;
+}
+
+.h1 {
+  font-size: $font-h1;
+  font-weight: 700;
+}
+
+.h2 {
+  font-size: $font-h2;
+  font-weight: 700;
+}
+
+.h3 {
+  font-size: $font-h3;
+  font-weight: 700;
+}
+
+.body-lg {
+  font-size: $font-body-lg;
+  font-weight: 400;
+}
+
+.body-md {
+  font-size: $font-body-md;
+  font-weight: 400;
+}
+.body-sm {
+  font-size: $font-body-sm;
+  font-weight: 400;
+}
+.gradient {
+  background: $gradient-primary;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

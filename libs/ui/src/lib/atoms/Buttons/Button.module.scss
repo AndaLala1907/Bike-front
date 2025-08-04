@@ -1,0 +1,44 @@
+@import '../../styles/variables.scss';
+
+.button {
+  padding: 0.8vw 2vw;
+  font-size: $font-body-md;
+  border: none;
+  border-radius: $border-radius-lg;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  font-weight: 500;
+  display: inline-block;
+  text-align: center;
+  font-style: italic;
+
+  &.primary {
+    background-color: $color-white;
+    color: $color-black;
+
+    &:hover {
+      background-color: darken($color-green, 5%);
+      color: $color-white;
+    }
+  }
+
+  &.secondary {
+    background-color: transparent;
+    border: 2px solid $color-green;
+    color: $color-green;
+
+    &:hover {
+      background-color: $color-green;
+      color: $color-white;
+    }
+  }
+
+  &.ghost {
+    background-color: transparent;
+    color: $color-black;
+
+    &:hover {
+      color: $color-green;
+    }
+  }
+}
