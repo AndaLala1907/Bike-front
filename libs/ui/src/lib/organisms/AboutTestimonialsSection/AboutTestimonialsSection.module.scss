@@ -1,0 +1,67 @@
+@import '../../styles/variables.scss';
+
+.wrapper {
+  padding: $section-spacing $padding-horizontal;
+  background-color: $color-white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-image: url('/assets/images/testimonial-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  padding: clamp(24px, 4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: clamp(350px, 40vw, 427px);
+  box-shadow: $shadow-soft;
+}
+
+.title {
+  font-size: $font-h2;
+  font-family: 'Ag Header H1', sans-serif;
+  font-style: italic;
+  margin-bottom: 1.5vw;
+
+  span {
+    background: $gradient-primary;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.description {
+  font-size: $font-body-md;
+  color: $color-black;
+  margin-bottom: 2.5vw;
+  max-width: 720px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+
+  .avatar {
+    border-radius: 50%;
+  }
+
+  .name {
+    font-weight: bold;
+    color: $color-black;
+  }
+
+  .role {
+    color: $color-gray-dark;
+    font-size: $font-body;
+  }
+}

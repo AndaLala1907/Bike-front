@@ -1,0 +1,66 @@
+@import '../../styles/variables.scss';
+
+.advantages {
+  width: 100%;
+  max-width: 1178px;
+  margin: 0 auto;
+  padding: $section-spacing $padding-horizontal;
+  text-align: center;
+
+  .title {
+    font-family: 'Ag Header H3', sans-serif;
+    font-size: clamp(22px, 3vw, 32px);
+    color: $color-black;
+    margin-bottom: clamp(32px, 3vw, 50px);
+  }
+
+  .cards {
+    display: flex;
+    gap: clamp(24px, 3vw, 49px);
+    justify-content: center;
+    flex-wrap: wrap;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  .card {
+    width: clamp(240px, 24vw, 360px);
+    height: clamp(300px, 33vw, 318px);
+    background-color: $color-white;
+    border: 1px solid #959595;
+    padding: clamp(16px, 2vw, 24px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: clamp(16px, 2vw, 26.5px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    border-radius: 8px;
+  }
+
+  .iconWrapper {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cardTitle {
+    font-family: 'Ag Body Text BT1', sans-serif;
+    font-size: clamp(16px, 1.8vw, 22px);
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .cardText {
+    font-family: 'Ag Body Text BT4', sans-serif;
+    font-size: clamp(12px, 1.4vw, 18px);
+    width: clamp(180px, 20vw, 278px);
+    line-height: 1.5;
+    margin: 0;
+  }
+}

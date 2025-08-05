@@ -1,0 +1,46 @@
+@import '../../styles/variables.scss';
+
+.hero {
+  width: 100%;
+  height: clamp(590px, 66vw, 1002px);
+  padding-top: clamp(50px, 13.2vw, 200px);
+  padding-left: clamp(20px, 6vw, 100px);
+  padding-right: clamp(20px, 6vw, 100px);
+  background-color: $color-white;
+  background-image: url('/assets/images/about-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  .content {
+    max-width: 512px;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(12px, 2vw, 32px);
+  }
+
+  .title {
+    font-family: 'Ag M3 Display Large', sans-serif;
+    font-size: clamp(28px, 3.2vw, 48px);
+    font-style: italic;
+    color: $color-black;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-family: 'Ag Subheader Sh8', sans-serif;
+    font-size: clamp(14px, 1.4vw, 25px);
+    color: $color-black;
+    width: clamp(205px, 19vw, 299px);
+    line-height: 1.5;
+  }
+
+  .brand {
+    font-family: 'Figma Hand Regular', sans-serif;
+    font-size: clamp(24px, 3.2vw, 40px);
+    line-height: 1;
+  }
+}

@@ -1,0 +1,62 @@
+@import '../../styles/variables.scss';
+
+.about {
+  width: 100%;
+  max-width: 1312px;
+  margin: 0 auto;
+  padding: $section-spacing $padding-horizontal;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .title {
+    font-family: 'Ag Header H1', sans-serif;
+    font-size: $font-h2;
+    color: $color-black;
+    margin-bottom: clamp(24px, 3vw, 48px);
+    text-align: center;
+  }
+
+  .paragraph {
+    font-family: 'Ag Subheader Sh5', sans-serif;
+    max-width: 943px;
+    height: auto;
+    font-size: clamp(14px, 1.2vw, 20px);
+    text-align: center;
+    margin-bottom: clamp(24px, 3vw, 48px);
+    color: $color-black;
+  }
+
+  .imageRow {
+    display: flex;
+    gap: 30px;
+    margin-bottom: clamp(32px, 4vw, 60px);
+
+    .image {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+
+  .textRow {
+    display: flex;
+    gap: 30px;
+    font-family: 'Ag Subheader Sh5', sans-serif;
+    font-size: clamp(14px, 1.2vw, 20px);
+    color: $color-black;
+    text-align: left;
+
+    p {
+      flex: 1;
+    }
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+}

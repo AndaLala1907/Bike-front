@@ -1,11 +1,19 @@
 'use client';
 
-import React from 'react';
+import {
+  AboutHeroSection,
+  AboutMainSection,
+  AboutAdvantagesSection,
+  AboutTestimonialsSection,
+} from '@bikeapi/ui';
 
 export default function AboutPage() {
   return (
-    <div>
-      <h1>About Page</h1>
-    </div>
+    <>
+      <AboutHeroSection />
+      <AboutMainSection />
+      <AboutAdvantagesSection />
+      <AboutTestimonialsSection />
+    </>
   );
 }
